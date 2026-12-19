@@ -1,0 +1,36 @@
+INTERNET DATA TRACKER
+
+Shows which programs on your PC use the internet, how much, and where the data goes,
+also while you are away from the keyboard.
+
+You need 64-bit Windows 11, or Windows 10 version 2004 or later.
+
+
+INSTALL
+
+1. Extract the zip file first: right-click it and choose "Extract All".
+
+2. In the extracted folder, double-click "install".
+   Windows may warn that it does not know this file. It says that about every script that
+   was sent to you and does not come from a known company. Only continue if you got it
+   directly from someone you trust: choose "More info", then "Run anyway".
+
+3. Read what it records. Type Y, and choose Yes when Windows asks for permission for
+   "Windows PowerShell".
+
+4. If it asks you to, sign out of Windows and in again once.
+
+5. Open "Internet Data Tracker" from the Start menu.
+
+Leave your antivirus on. It may check the new program for up to a minute.
+
+
+GOOD TO KNOW
+
+- Everything it records stays on your PC: programs, sites (private browser windows too)
+  and file names, for 90 days. You can change that or delete it all in its Settings.
+- Install it only on your own PC, and tell anyone else who uses your account.
+- To remove it, double-click "uninstall" in this folder. So keep the folder.
+- The program is built on your PC from the source code in this folder. You can read all of it.
+
+README.md explains the alerts, and what this tool cannot see. It opens in Notepad.
